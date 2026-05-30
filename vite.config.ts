@@ -57,14 +57,15 @@ export default defineConfig({
       registerType: 'autoUpdate',
       strategies: 'generateSW',
       manifest: {
-        name: 'IT Tools',
-        description: 'Aggregated set of useful tools for developers.',
+        name: 'Yammbo Tools',
+        short_name: 'Yammbo Tools',
+        description: 'Handy tools for developers, 100% in your browser.',
         display: 'standalone',
-        lang: 'fr-FR',
+        lang: 'en',
         start_url: `${baseUrl}?utm_source=pwa&utm_medium=pwa`,
         orientation: 'any',
-        theme_color: '#18a058',
-        background_color: '#f1f5f9',
+        theme_color: '#000000',
+        background_color: '#ffffff',
         icons: [
           {
             src: '/favicon-16x16.png',
