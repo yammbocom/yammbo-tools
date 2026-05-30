@@ -60,11 +60,7 @@ const tools = computed<ToolCategory[]>(() => [
             Yammbo Tools v{{ version }}
           </div>
           <div>
-            © {{ new Date().getFullYear() }} Yammbo — basado en
-            <c-link target="_blank" rel="noopener" href="https://github.com/CorentinTh/it-tools">
-              IT-Tools
-            </c-link>
-            (GPLv3)
+            © {{ new Date().getFullYear() }} Yammbo
           </div>
         </div>
       </div>
